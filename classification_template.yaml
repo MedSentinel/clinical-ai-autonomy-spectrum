@@ -1,0 +1,34 @@
+version: "v0.1"
+artifact: "Clinical AI Autonomy Spectrum"
+
+system_name: ""
+feature_name: ""
+workflow_context: ""
+date_reviewed: ""
+reviewer: ""
+
+classification:
+  primary_level: ""
+  secondary_levels: []
+  confidence: ""
+
+summary:
+  what_it_does: ""
+  why_this_level_fits: ""
+  ambiguity_notes: ""
+
+practical_influence:
+  surfaces_information: false
+  structures_information: false
+  suggests_interpretation_or_next_step: false
+  steers_action_through_defaults_or_prioritization: false
+  initiates_meaningful_downstream_action: false
+
+risk_notes:
+  primary_risk: ""
+  oversight_question: ""
+  traceability_question: ""
+
+notes:
+  sources: []
+  comments: ""
