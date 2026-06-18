@@ -39,6 +39,23 @@ This repository offers a compact taxonomy to make that boundary easier to discus
 | 4 | Direction | Steers action through ranking, defaults, or escalation |
 | 5 | Autonomous Action | Initiates meaningful downstream action with limited interruption |
 
+## At-a-glance diagram
+
+```mermaid
+flowchart LR
+    A["1. Retrieval<br/>Finds information"] --> B["2. Structuring<br/>Organizes information"]
+    B --> C["3. Recommendation<br/>Suggests a next step"]
+    C --> D["4. Direction<br/>Shapes action"]
+    D --> E["5. Autonomous Action<br/>Initiates action"]
+```
+
+Read the spectrum from left to right:
+
+- practical influence increases
+- human override often becomes harder in practice
+- oversight and traceability demands usually increase
+- failures become less like a single bad answer and more like a workflow problem
+
 ## How to use it
 
 This taxonomy works best when you apply it to a specific feature, workflow, or claim.
